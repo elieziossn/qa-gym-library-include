@@ -53,6 +53,15 @@ Este documento lista as issues disponíveis para implementação. Escolha uma, a
 
 ---
 
+## Outras Issues Sugeridas
+
+| # | Título | Foco |
+|---|--------|------|
+| 29 | Acrescentar volume e número de páginas ao `Book` | `Book` |
+| 30 | Melhorar a busca para considerar parte do título | `LibraryService` |
+
+---
+
 ## Convenção de branches
 
 Use o padrão:
