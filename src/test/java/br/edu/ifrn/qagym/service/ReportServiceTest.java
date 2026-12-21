@@ -50,6 +50,6 @@ class ReportServiceTest {
 
         assertThat(reportService.countAvailableBooks(List.of(emprestado))).isEqualTo(0);
         assertThat(reportService.countAvailableBooks(List.of())).isEqualTo(0);
-}
+    }
 
 }
