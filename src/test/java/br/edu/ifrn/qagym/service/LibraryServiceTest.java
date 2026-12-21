@@ -60,4 +60,36 @@ class LibraryServiceTest {
         service.addBook(b2);
         assertThat(service.getAllBooks()).hasSize(2);
     }
+
+    @Test
+    void deveRetornarZeroQuandoNaoExistemLivros(){
+        assertThat(service.countBooks()).isZero(); //
+    }
+
+    @Test
+    void deveContarDezLivrosNaBiblioteca() {
+        Book b1 = new Book("ISBN-1", "Confissões", "Santo Agostinho", 397);
+        Book b2 = new Book("ISBN-2", "Crime e Castigo", "Fiódor Dostoiévski", 1866);
+        Book b3 = new Book("ISBN-3", "Dom Casmurro", "Machado de Assis", 1899);
+        Book b4 = new Book("ISBN-4", "O Pequeno Príncipe", "Antoine de Saint-Exupéry", 1943);
+        Book b5 = new Book("ISBN-5", "1984", "George Orwell", 1949);
+        Book b6 = new Book("ISBN-6", "A Metamorfose", "Franz Kafka", 1915);
+        Book b7 = new Book("ISBN-7", "O Processo", "Franz Kafka", 1925);
+        Book b8 = new Book("ISBN-8", "Memórias Póstumas de Brás Cubas", "Machado de Assis", 1881);
+        Book b9 = new Book("ISBN-9", "O Príncipe", "Nicolau Maquiavel", 1532);
+        Book b10 = new Book("ISBN-10", "A República", "Platão", -375);
+
+        service.addBook(b1);
+        service.addBook(b2);
+        service.addBook(b3);
+        service.addBook(b4);
+        service.addBook(b5);
+        service.addBook(b6);
+        service.addBook(b7);
+        service.addBook(b8);
+        service.addBook(b9);
+        service.addBook(b10);
+
+        assertThat(service.countBooks()).isEqualTo(10);
+    }
 }
