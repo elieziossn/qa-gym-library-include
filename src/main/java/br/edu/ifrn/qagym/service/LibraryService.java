@@ -56,10 +56,11 @@ public class LibraryService {
         return 0;
     }
 
-    public int countAvailableBooks() {
-        // TODO: implementar contagem de livros disponíveis
-        return 0;
-    }
+public int countAvailableBooks() {
+    return (int) books.stream()
+            .filter(Book::isAvailable)
+            .count();
+}
 
     public int countUnavailableBooks() {
         // TODO: implementar contagem de livros indisponíveis
